@@ -1,0 +1,1 @@
+As the app comes further along in development, this page will continue to grow with newer developments as the project continues to take shape, so please come back for any updates!
