@@ -1,0 +1,1 @@
+Welcome to the wiki page for "Shuffle Board" an in-development app that allows users to find unique schedules for themselves or with their friends! To learn more about "Shuffle Board" please view the [README](https://github.com/evcarman/cs262C/blob/master/README.md) file.
