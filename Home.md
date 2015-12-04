@@ -6,5 +6,5 @@ Welcome to the wiki page for "Shuffle Board" an in-development app that allows u
 
 * To view a UML class diagram of the project, please click [here](https://github.com/evcarman/cs262C/blob/master/materials/UML_diagram.jpg).      
 
-* To view the URPS requirements, please click [here]
-(https://github.com/evcarman/cs262C/blob/master/materials/URPS.txt).
+* To view the supplemental specifications, please click [here]
+(https://github.com/evcarman/cs262C/blob/master/materials/SupplementalSpecs.txt).
