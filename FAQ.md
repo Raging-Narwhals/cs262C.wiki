@@ -4,7 +4,7 @@ Either:
 
 a. Swipe right
 
-OR
+⋅⋅⋅OR
 
 b. Tap the three lined button located on the top left-hand corner.
 
@@ -16,18 +16,18 @@ Fixed events are events that cannot be changed (i.e. a meeting). Flexible events
 2. If not on the Fixed Event tab, press the tab or swipe to change.
 3. Press the purple plus sign in the bottom right.
 4. Specify the data: 
-a. Name of the event.
+⋅⋅1. Name of the event.
+⋅⋅2. Start time. 
 
-b. Start time. (NOTE: The times must be inputted in ab:cd format as well as military time. i.e. 00:00 equals midnight, 12:00 equals noon, and 13:00 equal one o'clock.)
+⋅⋅⋅(NOTE: The times must be inputted in ab:cd format as well as military time. i.e. 00:00 equals midnight, 12:00 equals noon, and 13:00 equal one o'clock.)
 
-c. The stop time
-
-d. Days the event occurs on.
+⋅⋅3. The stop time
+⋅⋅4. Days the event occurs on.
 
 5. Press the add button.
 
 ### Q: How do I create a flexible event?
-A: Much like the fixed event,
+Much like the fixed event,
 1. Go to the Schedule View.
 2. If not on the Flexible Event tab, press the tab or swipe to change.
 3. Press the purple plus sign in the bottom right.
@@ -38,17 +38,15 @@ d. Days the event could occur on.
 5. Press the add button.
 
 ### Q: How do I see my schedule?
-A: To view the schedule in the weekly/calendar view, press the Calendar View button in the menu.
+To view the schedule in the weekly/calendar view, press the Calendar View button in the menu.
 
 To view the schedule in the list/schedule view, press the Schedule View button in the menu.
 
 ### Q: Can I edit my events?
-Yes, to do so: 1. Go to either the fixed or the flexible lists in the Schedule View.
-
+Yes, to do so: 
+1. Go to either the fixed or the flexible lists in the Schedule View.
 2. Press the event to be edited.
-
 3. Update the data.
-
 4. Press create event to update the event.
 
 ### Q: Can I have friends?
