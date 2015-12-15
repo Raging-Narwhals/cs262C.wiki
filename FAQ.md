@@ -21,6 +21,7 @@ Fixed events are events that cannot be changed (i.e. a meeting). Flexible events
   3. Stop time.
 
    (NOTE: The times must be inputted in ab:cd format as well as military time. i.e. 00:00 equals midnight, 12:00 equals noon, and 13:00 equal one o'clock.)
+
   4. Days the event occurs on.
 
 5. Press the add button.
