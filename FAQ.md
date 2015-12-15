@@ -24,7 +24,6 @@ Fixed events are events that cannot be changed (i.e. a meeting). Flexible events
 5. Press the add button.
 
 ### Q: How do I create a flexible event?
-Much like the fixed event,
 1. Go to the Schedule View.
 2. If not on the Flexible Event tab, press the tab or swipe to change.
 3. Press the purple plus sign in the bottom right.
