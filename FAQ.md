@@ -1,6 +1,7 @@
 ###Q: Where is the menu located?
 There are two ways access the menu.
 Either: 
+
 a. Swipe right
 
 OR
@@ -8,10 +9,10 @@ OR
 b. Tap the three lined button located on the top left-hand corner.
 
 ### Q: What is the difference between Fixed and Flexible events?
-A: Fixed events are events that cannot be changed (i.e. a meeting). Flexible events are at specified times within the week without affecting the fixed events. These events can be specified for a certain duration, certain days, and a certain quantity of times per week (i.e. working out).
+Fixed events are events that cannot be changed (i.e. a meeting). Flexible events are at specified times within the week without affecting the fixed events. These events can be specified for a certain duration, certain days, and a certain quantity of times per week (i.e. working out).
 
 ### Q: How do I create a fixed event?
-A: 1. Go to the Schedule View.
+1. Go to the Schedule View.
 2. If not on the Fixed Event tab, press the tab or swipe to change.
 3. Press the purple plus sign in the bottom right.
 4. Specify the data: a. Name of the event.
@@ -37,13 +38,16 @@ A: To view the schedule in the weekly/calendar view, press the Calendar View but
 To view the schedule in the list/schedule view, press the Schedule View button in the menu.
 
 ### Q: Can I edit my events?
-A: Yes, to do so: 1. Go to either the fixed or the flexible lists in the Schedule View.
+Yes, to do so: 1. Go to either the fixed or the flexible lists in the Schedule View.
+
 2. Press the event to be edited.
+
 3. Update the data.
+
 4. Press create event to update the event.
 
 ### Q: Can I have friends?
-A: Yes you can! To become friends with another user, both users must accept the friendship: one user adds the other, and the latter user has to accept the request for the friendship to be in effect.
+Yes you can! To become friends with another user, both users must accept the friendship: one user adds the other, and the latter user has to accept the request for the friendship to be in effect.
 
 To accept a friend request, switch into the Requests menu. A list of requests will be listed. Press the name of the user to be accepted and confirm.
 
