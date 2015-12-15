@@ -1,4 +1,4 @@
-## Q: Where is the menu located?
+###Q: Where is the menu located?
 A: There are two ways access the menu.
 Either: a. Swipe right
 OR
