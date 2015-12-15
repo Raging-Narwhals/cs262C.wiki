@@ -1,7 +1,10 @@
 ###Q: Where is the menu located?
-A: There are two ways access the menu.
-Either: a. Swipe right
+There are two ways access the menu.
+Either: 
+a. Swipe right
+
 OR
+
 b. Tap the three lined button located on the top left-hand corner.
 
 ### Q: What is the difference between Fixed and Flexible events?
